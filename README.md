@@ -13,11 +13,12 @@ The experience takes place inside an ordinary house where familiar objects and e
 - Object inspection with rotation and scaling
 - Inventory system
 - Usable Medicine that restores sanity
-- Environmental anomaly system
 - Sanity game-state system
 - Sanity HUD
 - Sanity-driven hallucination post-processing
-- Multiple anomaly behaviours including object movement, doors and lighting changes
+- Door-based environmental anomaly
+
+The wider anomaly system was designed to support multiple environmental changes, including objects moving, lighting changes and changes to familiar household objects. These represent the intended direction of the concept beyond the completed vertical slice.
 
 ## Controls
 
@@ -73,4 +74,4 @@ The project concept, design decisions, interface design and final implementation
 
 ## Project Scope
 
-Out of Place was developed as a vertical slice rather than a complete game. The project demonstrates the core interaction, inventory, anomaly and sanity systems required to establish the intended psychological horror experience.
+Out of Place was developed as a vertical slice rather than a complete game. The project demonstrates the core interaction, inventory, sanity and psychological-horror systems while establishing the intended direction for a larger anomaly system.
